@@ -37,7 +37,7 @@ jobs:
 
       # Step 3: Run the phone validation tests
       - name: Run phone validation tests
-        run: node test.js
+        run: node validation.js
 
 
       # Step 4: Confirm completion
